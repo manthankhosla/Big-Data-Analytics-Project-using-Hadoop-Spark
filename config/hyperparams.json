@@ -1,0 +1,20 @@
+{
+  "dataset": {
+    "raw_features_count": 796,
+    "selected_features_count": 74,
+    "target_column": "label",
+    "profit_weight": 0.104,
+    "loss_weight": 1.0
+  },
+  "model": {
+    "train_split": 0.8,
+    "test_split": 0.2,
+    "max_iter": 100,
+    "reg_param": 0.01,
+    "elastic_net_param": 0.0
+  },
+  "paths": {
+    "hdfs_data_path": "/user/hadoop/bank_data/",
+    "model_save_path": "my_bank_model_local"
+  }
+}
