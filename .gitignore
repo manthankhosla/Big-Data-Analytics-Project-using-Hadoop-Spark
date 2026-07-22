@@ -1,0 +1,34 @@
+# Python & PySpark
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Datasets & Heavy Binary Files
+*.csv
+*.parquet
+*.orc
+*.h5
+*.zip
+*.tar.gz
+
+# Spark & Metastore logs/db
+metastore_db/
+derby.log
+*.log
+spark-warehouse/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
