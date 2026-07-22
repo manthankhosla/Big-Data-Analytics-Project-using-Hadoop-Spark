@@ -1,0 +1,22 @@
+{
+  "model_name": "Weighted_Logistic_Regression_PySpark",
+  "version": "1.0.0",
+  "training_date": "2026-07-22",
+  "dataset_records": 650000,
+  "features_count": 74,
+  "metrics": {
+    "accuracy": 0.9099,
+    "area_under_roc": 0.949,
+    "precision_loss_class": 0.884,
+    "recall_loss_class": 0.912
+  },
+  "hyperparameters": {
+    "max_iter": 100,
+    "reg_param": 0.01,
+    "elastic_net_param": 0.0,
+    "class_weights": {
+      "profit": 0.104,
+      "loss": 1.0
+    }
+  }
+}
