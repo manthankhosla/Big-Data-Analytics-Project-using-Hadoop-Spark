@@ -14,10 +14,16 @@ except ImportError:
     from pyspark.sql import SparkSession
 
 
+from src.logger import setup_logger
+
+logger = setup_logger("SparkConfig")
+
+
 def get_spark_session(app_name="BankProfitabilityPrediction", enable_hive=True):
     """
     Builds and returns a PySpark SparkSession.
     """
+    logger.info(f"Building SparkSession for app: {app_name} (Hive enabled: {enable_hive})")
     builder = SparkSession.builder \
         .appName(app_name) \
         .config("spark.serializer", "org.apache.spark.serializer.KryoSerializer") \
@@ -27,7 +33,8 @@ def get_spark_session(app_name="BankProfitabilityPrediction", enable_hive=True):
     if enable_hive:
         builder = builder.enableHiveSupport()
 
-    spark = builder.get_oracle() if hasattr(builder, "get_oracle") else builder.getOrCreate()
+    spark = builder.getOrCreate()
+    logger.info(f"SparkSession successfully initialized. PySpark Version: {spark.version}")
     return spark
 
 
