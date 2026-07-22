@@ -16,5 +16,9 @@
   "paths": {
     "hdfs_data_path": "/user/hadoop/bank_data/",
     "model_save_path": "my_bank_model_local"
+  },
+  "logging": {
+    "level": "INFO",
+    "log_format": "[%(asctime)s] [%(levelname)s] [%(name)s]: %(message)s"
   }
 }
